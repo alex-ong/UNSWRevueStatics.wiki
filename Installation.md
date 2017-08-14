@@ -10,6 +10,7 @@ Other versions will probably work but this is what we are using
 
 # Installing fonts
 The correct fonts for usage by the program are inside /libs/fonts. 
+
 Windows:
 https://www.google.com.au/search?q=installing+fonts+windows
 
