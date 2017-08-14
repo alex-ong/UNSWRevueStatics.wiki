@@ -15,9 +15,9 @@ https://www.google.com.au/search?q=installing+fonts+windows
 Linux:
 https://www.google.com.au/search?q=install+fonts+linux
 
-#Running
-## Main application
+# Running Application
+### Main application
 Open main.py. Make sure you are opening it with python3.5.2 
 
-## DeskEmulator
+### DeskEmulator
 Open /DeskEmulator/DeskEmulator.py
