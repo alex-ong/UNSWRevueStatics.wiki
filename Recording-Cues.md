@@ -1,6 +1,6 @@
 Recording cues is a fairly straightforward process
 
-1. Set up the "look" of the scene as appropriate. This can be done using the faders, or Direct channel or group commands
+1. Set up the "look" of the scene as appropriate. This can be done using the faders, or [Direct channel](https://github.com/alex-ong/UNSWRevueStatics/wiki/Channel-Setting-commands) or [group](https://github.com/alex-ong/UNSWRevueStatics/wiki/Group-Setting-commands) commands
 2. Record the cue. `Record Cue x.y` or `Record Cue x`.
 
 Deleting a cue
