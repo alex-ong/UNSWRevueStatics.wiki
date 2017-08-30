@@ -12,9 +12,9 @@ If you have freshly installed UNSWRevueStatics, then this step is not necessary
 # Patching
 You can enter the patch menu by entering the `Main Menu` and then choosing the `Patching` number and pressing `Enter`
 
-* Setup Channel to DMX Binding
+* [Setup Channel to DMX Binding](https://github.com/alex-ong/UNSWRevueStatics/wiki/Channel-To-DMX-Binding)
 
-* Setup Group to Channel Binding
+* [Setup Group to Channel Binding](https://github.com/alex-ong/UNSWRevueStatics/wiki/Group-to-Channel-Binding)
 
-* Setup Fader to Group/Channel Binding
+* [Setup Fader to Group/Channel Binding](https://github.com/alex-ong/UNSWRevueStatics/wiki/Binding-Groups-and-Channels-To-Faders)
 
