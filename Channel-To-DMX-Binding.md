@@ -2,6 +2,7 @@ In this menu page, we are able to rebind which **Channels** output to which **DM
 [If you don't know what these are, click here](https://www.learnstagelighting.com/what-is-dmx-512/)
 
 The syntax is simple:
+
 Display: `Channel x @ y`  
 Input: x @ y  
 Description: Binds a channel to given DMX Address  
