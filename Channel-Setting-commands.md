@@ -10,9 +10,9 @@ Display: `Channel x`
 Console: `x`  
 Explanation: Selects channel x  
 
-Display: `@ y`
-Console: `@ y`
-Explanation: Sets all selected channels and groups to value y
+Display: `@ y`  
+Console: `@ y`  
+Explanation: Sets all selected channels and groups to value y  
 
 Display: `Channel x + Channel y ...`  
 Console: `x + y ...`  
