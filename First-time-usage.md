@@ -10,7 +10,11 @@ You can now choose the `Reset Desk` number, followed by hitting `Enter` to reset
 If you have freshly installed UNSWRevueStatics, then this step is not necessary
 
 # Patching
-You can enter the patch menu by entering the `Main Menu` and then choosing the `Patching` number and pressing Enter
-Setup Channel to DMX Binding
-Setup Group to Channel Binding
-Setup Fader to Group/Channel Binding
+You can enter the patch menu by entering the `Main Menu` and then choosing the `Patching` number and pressing `Enter`
+
+* Setup Channel to DMX Binding
+
+* Setup Group to Channel Binding
+
+* Setup Fader to Group/Channel Binding
+
