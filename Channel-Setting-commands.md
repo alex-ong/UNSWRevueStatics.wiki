@@ -14,7 +14,7 @@ Display: `Channel x + Channel y ...`
 Console: `x + y ...`  
 Explanation: Selects multiple channels
 
-Display: `Channel x thru Channel y - Channel z ...`
-Console: `x thru y - z`
-Explanation: Removes a channel from a given selection
+Display: `Channel x thru Channel y - Channel z ...`  
+Console: `x thru y - z`  
+Explanation: Removes a channel from a given selection  
    
