@@ -4,7 +4,7 @@ In this menu page, we are able to rebind which **Channels** output to which **DM
 The syntax is simple:
 
 Display: `Channel x @ y`  
-Input: x @ y  
+Input: `x @ y `  
 Description: Binds a channel to given DMX Address  
 
 Display: `Delete x`  
