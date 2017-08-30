@@ -13,9 +13,9 @@ Display: `Group x`
 Console: `Group x`  
 Explanation: Selects Group x  
 
-Display: `@ y`
-Console: `@ y`
-Explanation: Sets all selected channels and groups to value y
+Display: `@ y`  
+Console: `@ y`  
+Explanation: Sets all selected channels and groups to value y  
 
 Display: `Group x + Group y ...`  
 Console: `Group x + Group y ...`  
