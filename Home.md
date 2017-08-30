@@ -1,7 +1,3 @@
-Welcome to the UNSWRevueStatics wiki!
-
-I guess i'll write a whole bunch of documentation on how to use it at some point...
-
 # Installation
 [Click here](https://github.com/alex-ong/UNSWRevueStatics/wiki/Installation/)
 
