@@ -23,7 +23,7 @@ Solution - create a group where Channel1 is 70% and Channel2 is 100%.
 1. Select and set relevant channels.  
 This is done using [Channel setting](https://github.com/alex-ong/UNSWRevueStatics/wiki/Channel-Setting-commands) commands.  
 Note that only "Select and Set" commands will work (i.e. you can't just select, you must select and set value in one command.  
-2. Bind the current selection to a group
+2. Bind the current selection to a group  
 This is done by inputting `Record Group x`
 
 # Deleting Group Bindings
