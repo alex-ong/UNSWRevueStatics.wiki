@@ -12,8 +12,8 @@ I guess i'll write a whole bunch of documentation on how to use it at some point
 [Faders, Fader Pages, Master Fader](https://github.com/alex-ong/UNSWRevueStatics/wiki/Using-Faders)
  
 # Usage: Recording Cues
-[Recording Cues]
-TODO (e.g. always use groups to program since they can be rebound live)
+[Recording Cues](https://github.com/alex-ong/UNSWRevueStatics/wiki/Recording-Cues)
 
 # Playback
-TODO (next, previous, release)
+[Playing Cues](https://github.com/alex-ong/UNSWRevueStatics/wiki/Playing-Cues)
+
