@@ -10,7 +10,7 @@
 # Usage: Recording Cues
 [Recording Cues](https://github.com/alex-ong/UNSWRevueStatics/wiki/Recording-Cues)
 
-# Playback
+# Usage: Playback
 [Playing Cues](https://github.com/alex-ong/UNSWRevueStatics/wiki/Playing-Cues)
 
 # Appendix
