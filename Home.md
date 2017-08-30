@@ -6,11 +6,7 @@ I guess i'll write a whole bunch of documentation on how to use it at some point
 [Click here](https://github.com/alex-ong/UNSWRevueStatics/wiki/Installation/)
 
 # Setup
-TODO Patching(dmx mapping, group mapping, fader mapping)
-
-TODO Reset Desk
-
-TODO Default fade times
+[First time Setup](https://github.com/alex-ong/UNSWRevueStatics/wiki/First-time-usage/)
 
 # Usage: Faders and FaderPages, BAM, DBO
 TODO
