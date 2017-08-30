@@ -17,3 +17,7 @@ I guess i'll write a whole bunch of documentation on how to use it at some point
 # Playback
 [Playing Cues](https://github.com/alex-ong/UNSWRevueStatics/wiki/Playing-Cues)
 
+# Appendix
+[Programmer vs Playback vs Live](https://github.com/alex-ong/UNSWRevueStatics/wiki/Programmer-vs-Playback-vs-Live)
+[Channel programmer commands](https://github.com/alex-ong/UNSWRevueStatics/wiki/Channel-Setting-commands)
+[Group programmer commands](https://github.com/alex-ong/UNSWRevueStatics/wiki/Group-Setting-commands)
