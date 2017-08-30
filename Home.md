@@ -8,10 +8,11 @@ I guess i'll write a whole bunch of documentation on how to use it at some point
 # Setup
 [First time Setup](https://github.com/alex-ong/UNSWRevueStatics/wiki/First-time-usage/)
 
-# Usage: Faders and FaderPages, BAM, DBO
-TODO
-
+# Usage: Faders and FaderPages
+[Faders, Fader Pages, Master Fader] (https://github.com/alex-ong/UNSWRevueStatics/wiki/Using-Faders)
+ 
 # Usage: Recording Cues
 TODO (e.g. always use groups to program since they can be rebound live)
 
-(e.g. how to change time,explanation of crossfades)
+# Playback
+TODO (next, previous, release)
