@@ -1,0 +1,1 @@
+Group setting commands are exactly the same as Channel Setting commands, but with the `Group` button pressed to signify we are targeting groups rather than channels
