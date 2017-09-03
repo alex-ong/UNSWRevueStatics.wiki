@@ -19,3 +19,5 @@
 [Channel programmer commands](https://github.com/alex-ong/UNSWRevueStatics/wiki/Channel-Setting-commands)
 
 [Group programmer commands](https://github.com/alex-ong/UNSWRevueStatics/wiki/Group-Setting-commands)
+
+[Keyboard bindings](https://github.com/alex-ong/UNSWRevueStatics/wiki/Keyboard-Bindings)
