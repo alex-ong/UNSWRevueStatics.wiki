@@ -21,3 +21,6 @@
 [Group programmer commands](https://github.com/alex-ong/UNSWRevueStatics/wiki/Group-Setting-commands)
 
 [Keyboard bindings](https://github.com/alex-ong/UNSWRevueStatics/wiki/Keyboard-Bindings)
+
+# Pre-assembled
+[Read these instructions for plugging in and assembling the desk](https://github.com/alex-ong/UNSWRevueStatics/wiki/https://github.com/alex-ong/UNSWRevueStatics/wiki/Pre-Assembled-Desk)
