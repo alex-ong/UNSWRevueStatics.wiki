@@ -6,7 +6,9 @@ Should be cross-platform. Currently tested on Win7 x64, Win10 x64 and Orange Pi 
 Download and install Python 3.5.2 (32bit)
 https://www.python.org/downloads/release/python-352/
 use pip to install the following plugins:
+
 `pip-install python-rtmidi`
+
 `pip-install pyserial`
 
 
