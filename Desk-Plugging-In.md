@@ -1,4 +1,4 @@
-
+---
 First, plug all sliders and the DMX dongle into the USB Hub.
 Connect the USB Hub to external power.
 ![](https://i.imgur.com/R2KYS42.png)
