@@ -10,4 +10,5 @@ The keypad cluster with number-pad and associated buttons allow commands to be e
 
 # Precedence 
 If **Programmer** for a channel has a value, it overwrites all values.
+
 If **Programmer** has no value, then the highest value out of **Live** and **Playback** is shown
