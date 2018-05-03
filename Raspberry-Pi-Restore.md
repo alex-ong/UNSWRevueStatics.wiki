@@ -4,7 +4,7 @@ The guide is for windows.
 ## Backing up
 * Download and install [Win32DiskImager](http://sourceforge.net/projects/win32diskimager/)
 * Name your image file (UNSW-Revue-Pi-yyyy-mm-dd.img)
-* Choose the SD Card
+* Choose the SD Card - if it has multiple partitions, choose the one that is named "boot".
 * Press "read" to back it up.
 
 
