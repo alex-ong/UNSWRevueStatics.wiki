@@ -24,3 +24,4 @@
 
 # Pre-assembled
 [Read these instructions for plugging in and assembling the desk](https://github.com/alex-ong/UNSWRevueStatics/wiki/Pre-Assembled-Desk)
+[Raspberry Pi Troubleshooting](https://github.com/alex-ong/UNSWRevueStatics/wiki/Raspberry-Pi)
