@@ -7,7 +7,7 @@ Computer guide
 * [Win7/Win8/Win10 Guide](https://github.com/alex-ong/UNSWRevueStatics/wiki/Windows)
 
 # Setup
-[First time Setup](https://github.com/alex-ong/UNSWRevueStatics/wiki/First-time-usage/)
+[Setting up UNSWRevueStatics desk for a new show](https://github.com/alex-ong/UNSWRevueStatics/wiki/First-time-usage/)
 
 # Usage: Faders and FaderPages
 [Faders, Fader Pages, Master Fader](https://github.com/alex-ong/UNSWRevueStatics/wiki/Using-Faders)
