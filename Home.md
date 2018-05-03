@@ -1,4 +1,4 @@
-# Installation
+# Installation of Software on a PC
 [Click here](https://github.com/alex-ong/UNSWRevueStatics/wiki/Installation/)
 
 # Setup
