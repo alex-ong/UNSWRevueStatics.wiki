@@ -1,5 +1,6 @@
 # Pre-assembled
-[Read these instructions for plugging in and assembling the desk](https://github.com/alex-ong/UNSWRevueStatics/wiki/Pre-Assembled-Desk)
+First, assemble the hardware
+* [Read these instructions for plugging in and assembling the desk](https://github.com/alex-ong/UNSWRevueStatics/wiki/Pre-Assembled-Desk)
 
 Computer guide
 * [Raspberry Pi Troubleshooting](https://github.com/alex-ong/UNSWRevueStatics/wiki/Raspberry-Pi)
