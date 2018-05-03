@@ -3,8 +3,8 @@ First, assemble the hardware
 * [Read these instructions for plugging in and assembling the desk](https://github.com/alex-ong/UNSWRevueStatics/wiki/Pre-Assembled-Desk)
 
 Computer guide
-* [Raspberry Pi Troubleshooting](https://github.com/alex-ong/UNSWRevueStatics/wiki/Raspberry-Pi)
-* [Win7/Win8/Win10 Troubleshooting](https://github.com/alex-ong/UNSWRevueStatics/wiki/Windows)
+* [Raspberry Pi Guide](https://github.com/alex-ong/UNSWRevueStatics/wiki/Raspberry-Pi)
+* [Win7/Win8/Win10 Guide](https://github.com/alex-ong/UNSWRevueStatics/wiki/Windows)
 
 # Setup
 [First time Setup](https://github.com/alex-ong/UNSWRevueStatics/wiki/First-time-usage/)
