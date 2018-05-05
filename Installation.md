@@ -7,9 +7,9 @@ Download and install Python 3.5.2 (32bit)
 https://www.python.org/downloads/release/python-352/
 use pip to install the following plugins:
 
-`pip-install python-rtmidi`
+`pip install python-rtmidi`
 
-`pip-install pyserial`
+`pip install pyserial`
 
 
 Other versions will probably work but this is what we are using
