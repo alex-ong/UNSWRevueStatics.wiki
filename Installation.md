@@ -13,9 +13,12 @@ use pip to install the following plugins:
 
 
 Other versions will probably work but this is what we are using
-python (Tested with version 3.5.2)
-python-rtmidi (Tested with version 1.1.0)
-pyserial (Tested with version 3.4)
+
+* python (Tested with version 3.5.2)
+
+* python-rtmidi (Tested with version 1.1.0)
+
+* pyserial (Tested with version 3.4)
 
 # Installing fonts
 The correct fonts for usage by the program are inside /libs/fonts. 
