@@ -32,9 +32,13 @@ https://www.google.com.au/search?q=install+fonts+linux
 # Running Application
 ### Main application
 
-Open main.py. Make sure you are opening it with python3.5.2 
+The main application consists of 3 parts
+1. Midi reader/forwarder (reads midi signals from daughterboards, forwards to GUI)
+2. DMX Sender (receives channel values from GUI, sends to DMX King dongle)
+3. GUI application
 
-TODO: Run from "run-all"
+windows: modify and run "run-all.bat", or "run-all dev.bat"
+linux: run "run-all"
 
 ### DeskEmulator
 This is a tool to pretend you have a desk when you really don't. Useful for sliders etc.
