@@ -28,7 +28,9 @@ https://www.google.com.au/search?q=install+fonts+linux
 
 # Running Application
 ### Main application
+
 Open main.py. Make sure you are opening it with python3.5.2 
+
 TODO: Run from "run-all"
 
 ### DeskEmulator
