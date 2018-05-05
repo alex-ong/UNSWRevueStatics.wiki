@@ -37,8 +37,9 @@ The main application consists of 3 parts
 2. DMX Sender (receives channel values from GUI, sends to DMX King dongle)
 3. GUI application
 
-windows: modify and run "run-all.bat", or "run-all dev.bat"
-linux: run "run-all"
+windows: modify and run `run-all.bat`, or `run-all dev.bat`. Note that you may have to adjust the script to target the right COM port for the DMX sender. (note it states COM4, however the real port could be COM3, COM5 etc. Use Windows Device Manager to find out what port the DMX King Dongle is using)
+
+linux: run `run-all`
 
 ### DeskEmulator
 This is a tool to pretend you have a desk when you really don't. Useful for sliders etc.
