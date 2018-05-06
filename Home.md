@@ -18,6 +18,8 @@ Computer guide
 # Usage: Playback
 [Playing Cues](https://github.com/alex-ong/UNSWRevueStatics/wiki/Playing-Cues)
 
+# Usage: Wireless Desk
+You can control the desk via a bluetooth [keyboard](https://github.com/alex-ong/UNSWRevueStatics/wiki/Keyboard-Bindings). This enables you to walk around theatre.
 # Appendix
 [Programmer vs Playback vs Live](https://github.com/alex-ong/UNSWRevueStatics/wiki/Programmer-vs-Playback-vs-Live)
 
