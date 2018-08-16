@@ -6,6 +6,7 @@ Please read all documentation before continuing.
 
 ## Configuring computer
 **These instructions are not necessary unless you are installing the software from scratch on a new computer**
+
 [Raspberry Pi](https://github.com/alex-ong/UNSWRevueStatics/wiki/Raspberry-Pi)
 
 [Computer (windows)](https://github.com/alex-ong/UNSWRevueStatics/wiki/Windows)
