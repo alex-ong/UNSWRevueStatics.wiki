@@ -19,4 +19,4 @@
 
 **Cue Numbering and Order**
 
-Cue 1.10 is played after cue 1.9. Cue 1.10 is not the same as Cue 1.1.
+Cue 1.10 is played _after_ Cue 1.9. Cue 1.10 is not the same as Cue 1.1.
