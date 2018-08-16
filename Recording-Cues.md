@@ -18,4 +18,5 @@
 4. Type the Down-Time, followed by `Enter`
 
 **Cue Numbering and Order**
+
 Cue 1.10 is played after cue 1.9. Cue 1.10 is not the same as Cue 1.1.
