@@ -5,9 +5,7 @@ Please read all documentation before continuing.
 [Plugging in desk to hub](https://github.com/alex-ong/UNSWRevueStatics/wiki/Desk-Plugging-In)
 
 ## Configuring computer
-
-Since you can use the desk with either a computer or the included Raspberry Pi, please follow the link for information about Raspberry Pi.
-
+**These instructions are not necessary unless you are installing the software from scratch on a new computer**
 [Raspberry Pi](https://github.com/alex-ong/UNSWRevueStatics/wiki/Raspberry-Pi)
 
 [Computer (windows)](https://github.com/alex-ong/UNSWRevueStatics/wiki/Windows)
